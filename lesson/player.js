@@ -15,7 +15,7 @@ $('#loading').outerHTML=`
 <main tabindex="-1"></main>
 <footer><div class="progress"></div><div id="counter"></div>
 <nav aria-label="페이지 이동"><button id="prev" aria-label="이전 장">${arrow}이전</button><button id="next"></button></nav>
-<div class="credit">기리공작소　·　v1.3.0</div></footer>
+<div class="credit">기리공작소　·　v1.3.1</div></footer>
 <dialog id="menu" aria-label="수업 목차"><div class="bar"><b>수업 목차</b>${close}</div>
 <div id="links"></div><small>← → 이동　·　M 목차　·　F 전체 화면　·　Esc 닫기</small></dialog>
 <dialog id="zoom" aria-label="그림 확대"><div class="bar"><b></b><button id="scale">두 배 확대</button>${close}</div><div id="detail"></div></dialog>

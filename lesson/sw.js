@@ -1,6 +1,6 @@
 // This worker only serves the presentation. Never intercept album, room or student data.
 const root=self.registration.scope;
-const html=root+'?v=1.3.0';
+const html=root+'?v=1.3.1';
 const bucket='pocket-album:lesson:'+new URL(root).pathname;
 const inflight=new Map();
 
